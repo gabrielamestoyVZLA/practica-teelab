@@ -1,0 +1,45 @@
+        #contenedor {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-family: sans-serif;
+        }
+
+        article {
+            border: 1px solid #ccc;
+            padding: 15px;
+            width: 220px;
+            background: #f9f9f9;
+            border-radius: 8px;
+        }
+
+        article img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        article h3 {
+            font-size: 1.1em;
+            margin: 10px 0;
+            color: #333;
+        }
+
+        article p {
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        .precio {
+            font-weight: bold;
+            font-size: 1.2em;
+            display: block;
+            margin: 10px 0;
+        }
+
+        button {
+            margin-top: 10px;
+            width: 100%;
+            padding: 5px;
+            cursor: pointer;
+        }
